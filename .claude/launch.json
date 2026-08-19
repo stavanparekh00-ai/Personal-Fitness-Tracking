@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ledger-web",
+      "cwd": "C:\\Users\\stuti\\Downloads\\Personal Fitness App\\ledger",
+      "runtimeExecutable": "C:\\Windows\\System32\\cmd.exe",
+      "runtimeArgs": ["/d", "/s", "/c", "set PATH=C:\\Program Files\\nodejs;%PATH% && npx expo start --web --clear"],
+      "port": 8081
+    }
+  ]
+}
